@@ -1,0 +1,7 @@
+build/
+dist/
+installer/output/
+tools/ffmpeg/*.exe
+tools/ffmpeg/*.dll
+*.o
+build-tests/

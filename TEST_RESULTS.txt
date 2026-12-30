@@ -1,0 +1,38 @@
+PASS Windows CRLF + BOM metadata regression
+PASS Real FFprobe flat output converted to Windows CRLF
+PASS Real FFprobe default section output
+PASS Missing index rejected; cover art skipped
+PASS FFprobe automatic second writer fallback via subprocess
+PASS FFprobe empty metadata produces useful diagnostics
+PASS probe Unicode path
+PASS MP4 H.264 and collision safety
+PASS resize FPS and mute
+PASS audio extraction MP3
+PASS FLAC
+PASS PNG first frame
+PASS WebP
+PASS animated GIF
+PASS remux MKV
+PASS Live VP8 Opus WebM duration and MP4 fallback
+PASS QSV frame-rate error retry, verified CFR and source FPS ceiling
+PASS strict target + two pass
+PASS impossible strict target
+PASS FFV1 MKV
+PASS VP9 WebM
+PASS H.265
+PASS AVI MPEG-4
+PASS MOV H.264
+PASS AAC M4A
+PASS WAV PCM
+PASS JPEG BMP TIFF
+PASS Opus
+PASS AV1
+PASS OGG Vorbis
+PASS auto GPU fallback
+PASS parallel same stem collision
+PASS cancel running process
+PASS ZIP64 export
+PASS source and temp files protected
+35 passed, 0 failed
+
+Validation environment: Linux native G++ C++20 and FFmpeg 7.1.6. QSV compatibility paths simulated; physical Intel GPU, Windows Qt UI and build scripts not executed.
